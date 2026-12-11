@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="152" viewBox="0 0 880 152" role="img" aria-label="Manoj Chowdary Kari - GitHub Profile Header">
+  <title>Manoj Chowdary Kari</title>
+  <defs>
+    <pattern id="grid-dark" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#30363D" opacity="0.65" />
+    </pattern>
+  </defs>
+
+  <!-- Base frame -->
+  <rect x="0.5" y="0.5" width="879" height="151" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+
+  <!-- Subtle right-column dot texture -->
+  <rect x="641" y="1" width="238" height="150" rx="9" fill="url(#grid-dark)" opacity="0.52" />
+
+  <!-- Left editorial accent rule -->
+  <rect x="28" y="28" width="2.5" height="96" rx="1.25" fill="#58A6FF" opacity="0.72" />
+
+  <!-- Right-column hairline divider -->
+  <line x1="640" y1="26" x2="640" y2="126" stroke="#21262D" stroke-width="1" />
+
+  <!-- Left column: identity -->
+  <text x="46" y="44" fill="#9DA7B3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1.2">MANOJ-CK2008  /  BMSCE CSE</text>
+
+  <text x="46" y="84" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" letter-spacing="-0.6">Manoj Chowdary Kari</text>
+
+  <text x="46" y="114" fill="#9DA7B3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Systems &amp; agent security  ·  Full-stack web &amp; mobile  ·  Upstream ML &amp; OTel</text>
+
+  <!-- Right column (locked to x=666..846, width=180) -->
+  <text x="846" y="44" text-anchor="end" fill="#9DA7B3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="0.8">BENGALURU · UTC+5:30</text>
+
+  <!-- Row 1 chips (x=666..846) -->
+  <rect x="666" y="66" width="56" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <text x="694" y="80.5" text-anchor="middle" fill="#C9D1D9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Python</text>
+
+  <rect x="728" y="66" width="76" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <text x="766" y="80.5" text-anchor="middle" fill="#C9D1D9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">TypeScript</text>
+
+  <rect x="810" y="66" width="36" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <text x="828" y="80.5" text-anchor="middle" fill="#C9D1D9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">C++</text>
+
+  <!-- Row 2 chips (x=666..846) -->
+  <rect x="666" y="94" width="54" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <text x="693" y="108.5" text-anchor="middle" fill="#C9D1D9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Java</text>
+
+  <rect x="726" y="94" width="60" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <text x="756" y="108.5" text-anchor="middle" fill="#C9D1D9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Kotlin</text>
+
+  <rect x="792" y="94" width="54" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <text x="819" y="108.5" text-anchor="middle" fill="#C9D1D9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">SQL</text>
+</svg>
