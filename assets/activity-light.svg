@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="142" viewBox="0 0 880 142" role="img" aria-label="GitHub Activity Snapshot as of Dec 2026">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="142" viewBox="0 0 880 142" role="img" aria-label="GitHub Activity Snapshot (DEC 2026)">
   <title>GitHub Activity Snapshot</title>
 
-  <!-- Panel 1: 28-day real contribution pulse (x=0..336) -->
+  <!-- Panel 1: 28-day live contribution pulse (x=0..336) -->
   <rect x="0.5" y="0.5" width="335" height="141" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
   <text x="18" y="25" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.0">ACTIVITY · LAST 28 DAYS</text>
   <text x="318" y="25" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">DEC 2026</text>
@@ -27,12 +27,12 @@
   <rect x="178.5" y="96.1" width="7.5" height="15.9" rx="2" fill="#40C463"><title>2026-12-08: 9</title></rect>
   <rect x="189.2" y="90.9" width="7.5" height="21.1" rx="2" fill="#30A14E"><title>2026-12-09: 20</title></rect>
   <rect x="199.9" y="106.0" width="7.5" height="6.0" rx="2" fill="#9BE9A8"><title>2026-12-10: 1</title></rect>
-  <rect x="210.6" y="92.4" width="7.5" height="19.6" rx="2" fill="#30A14E"><title>2026-12-11: 16</title></rect>
-  <rect x="221.3" y="86.1" width="7.5" height="25.9" rx="2" fill="#216E39"><title>2026-12-12: 41</title></rect>
+  <rect x="210.6" y="92.4" width="7.5" height="19.6" rx="2" fill="#40C463"><title>2026-12-11: 16</title></rect>
+  <rect x="221.3" y="86.1" width="7.5" height="25.9" rx="2" fill="#30A14E"><title>2026-12-12: 41</title></rect>
   <rect x="232.0" y="76.0" width="7.5" height="36.0" rx="2" fill="#216E39"><title>2026-12-13: 180</title></rect>
   <rect x="242.7" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-12-14: 0</title></rect>
   <rect x="253.4" y="89.4" width="7.5" height="22.6" rx="2" fill="#30A14E"><title>2026-12-15: 25</title></rect>
-  <rect x="264.1" y="92.0" width="7.5" height="20.0" rx="2" fill="#30A14E"><title>2026-12-16: 17</title></rect>
+  <rect x="264.1" y="92.0" width="7.5" height="20.0" rx="2" fill="#40C463"><title>2026-12-16: 17</title></rect>
   <rect x="274.8" y="94.8" width="7.5" height="17.2" rx="2" fill="#40C463"><title>2026-12-17: 11</title></rect>
   <rect x="285.5" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-12-18: 0</title></rect>
   <rect x="296.2" y="90.9" width="7.5" height="21.1" rx="2" fill="#30A14E"><title>2026-12-19: 20</title></rect>
@@ -47,14 +47,12 @@
   <text x="368" y="25" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.0">UPSTREAM OPEN SOURCE</text>
 
   <text x="368" y="56" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="600">7</text>
-  <text x="388" y="56" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">PRs across 5 upstream repos</text>
+  <text x="390" y="56" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">PRs across 5 upstream repos</text>
 
-  <!-- Segmented status bar (x=368..600) -->
-  <rect x="368" y="74" width="34" height="10" rx="3" fill="#8250DF" />
-  <rect x="405" y="74" width="34" height="10" rx="3" fill="#1A7F37" />
-  <rect x="442" y="74" width="158" height="10" rx="3" fill="#0969DA" />
+  <rect x="368.0" y="74" width="32.3" height="10" rx="3" fill="#8250DF" />
+  <rect x="403.3" y="74" width="32.3" height="10" rx="3" fill="#1A7F37" />
+  <rect x="438.6" y="74" width="161.4" height="10" rx="3" fill="#0969DA" />
 
-  <!-- Legend -->
   <circle cx="372" cy="104" r="3.5" fill="#8250DF" />
   <text x="381" y="107.5" fill="#24292F" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">1 merged</text>
 
@@ -70,15 +68,13 @@
   <rect x="632.5" y="0.5" width="247" height="141" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
   <text x="650" y="24" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.0">CURRENTLY ACTIVE IN</text>
 
-  <circle cx="654" cy="46" r="3.8" fill="#7F52FF" />
+  <circle cx="654" cy="46" r="3.8" fill="#A97BFF" />
   <text x="665" y="49.5" fill="#1F2328" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600">opentelemetry-kotlin</text>
-  <text x="665" y="62.5" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">PRs #2051, #2052 (compat &amp; export)</text>
-
-  <circle cx="654" cy="80" r="3.8" fill="#E11D48" />
-  <text x="665" y="83.5" fill="#1F2328" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600">openvino</text>
-  <text x="665" y="96.5" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">PyTorch C++ frontend ops</text>
-
-  <circle cx="654" cy="114" r="3.8" fill="#3572A5" />
-  <text x="665" y="117.5" fill="#1F2328" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600">otel-python &amp; typeshed</text>
-  <text x="665" y="130.5" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">#5424 approved · #17066 merged</text>
+  <text x="665" y="62.5" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">PRs #2052, #2051 (in review)</text>
+  <circle cx="654" cy="80" r="3.8" fill="#3572A5" />
+  <text x="665" y="83.5" fill="#1F2328" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600">otel-python-contrib</text>
+  <text x="665" y="96.5" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">PR #5424 (approved)</text>
+  <circle cx="654" cy="114" r="3.8" fill="#f34b7d" />
+  <text x="665" y="117.5" fill="#1F2328" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600">openvino</text>
+  <text x="665" y="130.5" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">PRs #40688, #40640 (in review)</text>
 </svg>
