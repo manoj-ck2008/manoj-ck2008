@@ -60,4 +60,4 @@ JavaFX desktop placement-readiness studio built on raw JDBC, custom connection p
 
 ---
 
-<sub><strong>Say hi:</strong> <a href="mailto:manojchowdary.kari@gmail.com">manojchowdary.kari@gmail.com</a> &nbsp;·&nbsp; <a href="https://github.com/manoj-ck2008">GitHub</a> &nbsp;·&nbsp; <a href="https://mindsmeet.vercel.app">MindsMeet</a> &nbsp;·&nbsp; Always up for talking systems, open source, or weird bugs.</sub>
+<sub><strong>Say hi:</strong> <a href="mailto:manojchowdary.kari@gmail.com">manojchowdary.kari@gmail.com</a> &nbsp;·&nbsp; <a href="https://github.com/manoj-ck2008">GitHub</a> &nbsp;·&nbsp; <a href="https://mindsmeet.vercel.app">MindsMeet</a> &nbsp;·&nbsp; Open to systems, AI-infra, or full-stack internships, open-source mentorships, and talking weird bugs.</sub>
