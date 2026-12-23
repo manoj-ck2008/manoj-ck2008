@@ -253,7 +253,7 @@ def render_svg(theme_name: str, stats: dict) -> str:
         headline_sub = "contributions in the past year"
         mid_footer = f"{public_commits} public · {private_cnt} private"
     else:
-        headline_sub = "public contributions (12m)"
+        headline_sub = "contributions in the past year"
         mid_footer = f"{public_commits} commits · {stats['prs_total']} PRs · {stats['issues']} issues"
 
     start_label = fmt_short_date(days[0]["date"]) if days else ""
