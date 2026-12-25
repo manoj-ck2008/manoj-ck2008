@@ -9,38 +9,38 @@
   <text x="18" y="56" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="600">1,004</text>
   <text x="96" y="56" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">contributions in the past year</text>
 
-  <rect x="18.0" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-11-27: 0</title></rect>
-  <rect x="28.7" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-11-28: 0</title></rect>
-  <rect x="39.4" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-11-29: 0</title></rect>
-  <rect x="50.1" y="100.9" width="7.5" height="11.1" rx="2" fill="#9BE9A8"><title>2026-11-30: 4</title></rect>
-  <rect x="60.8" y="98.5" width="7.5" height="13.5" rx="2" fill="#40C463"><title>2026-12-01: 6</title></rect>
-  <rect x="71.5" y="93.2" width="7.5" height="18.8" rx="2" fill="#40C463"><title>2026-12-02: 14</title></rect>
-  <rect x="82.2" y="104.4" width="7.5" height="7.6" rx="2" fill="#9BE9A8"><title>2026-12-03: 2</title></rect>
-  <rect x="92.9" y="104.4" width="7.5" height="7.6" rx="2" fill="#9BE9A8"><title>2026-12-04: 2</title></rect>
-  <rect x="103.6" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-12-05: 0</title></rect>
-  <rect x="114.3" y="104.4" width="7.5" height="7.6" rx="2" fill="#9BE9A8"><title>2026-12-06: 2</title></rect>
-  <rect x="125.0" y="102.4" width="7.5" height="9.6" rx="2" fill="#9BE9A8"><title>2026-12-07: 3</title></rect>
-  <rect x="135.7" y="96.1" width="7.5" height="15.9" rx="2" fill="#40C463"><title>2026-12-08: 9</title></rect>
-  <rect x="146.4" y="90.9" width="7.5" height="21.1" rx="2" fill="#30A14E"><title>2026-12-09: 20</title></rect>
-  <rect x="157.1" y="106.0" width="7.5" height="6.0" rx="2" fill="#9BE9A8"><title>2026-12-10: 1</title></rect>
-  <rect x="167.8" y="92.4" width="7.5" height="19.6" rx="2" fill="#40C463"><title>2026-12-11: 16</title></rect>
-  <rect x="178.5" y="86.1" width="7.5" height="25.9" rx="2" fill="#30A14E"><title>2026-12-12: 41</title></rect>
-  <rect x="189.2" y="76.0" width="7.5" height="36.0" rx="2" fill="#216E39"><title>2026-12-13: 180</title></rect>
-  <rect x="199.9" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-12-14: 0</title></rect>
-  <rect x="210.6" y="89.4" width="7.5" height="22.6" rx="2" fill="#30A14E"><title>2026-12-15: 25</title></rect>
-  <rect x="221.3" y="92.0" width="7.5" height="20.0" rx="2" fill="#40C463"><title>2026-12-16: 17</title></rect>
-  <rect x="232.0" y="94.8" width="7.5" height="17.2" rx="2" fill="#40C463"><title>2026-12-17: 11</title></rect>
-  <rect x="242.7" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-12-18: 0</title></rect>
-  <rect x="253.4" y="90.9" width="7.5" height="21.1" rx="2" fill="#30A14E"><title>2026-12-19: 20</title></rect>
-  <rect x="264.1" y="85.6" width="7.5" height="26.4" rx="2" fill="#30A14E"><title>2026-12-20: 44</title></rect>
-  <rect x="274.8" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-12-21: 0</title></rect>
-  <rect x="285.5" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-12-22: 0</title></rect>
-  <rect x="296.2" y="80.8" width="7.5" height="31.2" rx="2" fill="#216E39"><title>2026-12-23: 90</title></rect>
-  <rect x="306.9" y="102.4" width="7.5" height="9.6" rx="2" fill="#9BE9A8"><title>2026-12-24: 3</title></rect>
+  <rect x="18.0" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-11-28: 0</title></rect>
+  <rect x="28.7" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-11-29: 0</title></rect>
+  <rect x="39.4" y="100.9" width="7.5" height="11.1" rx="2" fill="#9BE9A8"><title>2026-11-30: 4</title></rect>
+  <rect x="50.1" y="98.5" width="7.5" height="13.5" rx="2" fill="#40C463"><title>2026-12-01: 6</title></rect>
+  <rect x="60.8" y="93.2" width="7.5" height="18.8" rx="2" fill="#40C463"><title>2026-12-02: 14</title></rect>
+  <rect x="71.5" y="104.4" width="7.5" height="7.6" rx="2" fill="#9BE9A8"><title>2026-12-03: 2</title></rect>
+  <rect x="82.2" y="104.4" width="7.5" height="7.6" rx="2" fill="#9BE9A8"><title>2026-12-04: 2</title></rect>
+  <rect x="92.9" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-12-05: 0</title></rect>
+  <rect x="103.6" y="104.4" width="7.5" height="7.6" rx="2" fill="#9BE9A8"><title>2026-12-06: 2</title></rect>
+  <rect x="114.3" y="102.4" width="7.5" height="9.6" rx="2" fill="#9BE9A8"><title>2026-12-07: 3</title></rect>
+  <rect x="125.0" y="96.1" width="7.5" height="15.9" rx="2" fill="#40C463"><title>2026-12-08: 9</title></rect>
+  <rect x="135.7" y="90.9" width="7.5" height="21.1" rx="2" fill="#30A14E"><title>2026-12-09: 20</title></rect>
+  <rect x="146.4" y="106.0" width="7.5" height="6.0" rx="2" fill="#9BE9A8"><title>2026-12-10: 1</title></rect>
+  <rect x="157.1" y="92.4" width="7.5" height="19.6" rx="2" fill="#40C463"><title>2026-12-11: 16</title></rect>
+  <rect x="167.8" y="86.1" width="7.5" height="25.9" rx="2" fill="#30A14E"><title>2026-12-12: 41</title></rect>
+  <rect x="178.5" y="76.0" width="7.5" height="36.0" rx="2" fill="#216E39"><title>2026-12-13: 180</title></rect>
+  <rect x="189.2" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-12-14: 0</title></rect>
+  <rect x="199.9" y="89.4" width="7.5" height="22.6" rx="2" fill="#30A14E"><title>2026-12-15: 25</title></rect>
+  <rect x="210.6" y="92.0" width="7.5" height="20.0" rx="2" fill="#40C463"><title>2026-12-16: 17</title></rect>
+  <rect x="221.3" y="94.8" width="7.5" height="17.2" rx="2" fill="#40C463"><title>2026-12-17: 11</title></rect>
+  <rect x="232.0" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-12-18: 0</title></rect>
+  <rect x="242.7" y="90.9" width="7.5" height="21.1" rx="2" fill="#30A14E"><title>2026-12-19: 20</title></rect>
+  <rect x="253.4" y="85.6" width="7.5" height="26.4" rx="2" fill="#30A14E"><title>2026-12-20: 44</title></rect>
+  <rect x="264.1" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-12-21: 0</title></rect>
+  <rect x="274.8" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-12-22: 0</title></rect>
+  <rect x="285.5" y="80.8" width="7.5" height="31.2" rx="2" fill="#216E39"><title>2026-12-23: 90</title></rect>
+  <rect x="296.2" y="102.4" width="7.5" height="9.6" rx="2" fill="#9BE9A8"><title>2026-12-24: 3</title></rect>
+  <rect x="306.9" y="109.0" width="7.5" height="3.0" rx="2" fill="#EBEDF0"><title>2026-12-25: 0</title></rect>
 
-  <text x="18" y="129" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Nov 27</text>
+  <text x="18" y="129" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Nov 28</text>
   <text x="168" y="129" text-anchor="middle" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">943 commits · 34 PRs · 5 issues</text>
-  <text x="318" y="129" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Dec 24</text>
+  <text x="318" y="129" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Dec 25</text>
 
   <!-- Panel 2: Upstream OSS breakdown (x=350..618, width=268) -->
   <rect x="350.5" y="0.5" width="267" height="141" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
