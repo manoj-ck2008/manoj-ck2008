@@ -246,7 +246,8 @@ def render_svg(theme_name: str, stats: dict) -> str:
 
     total_year = int(stats["total_year"])
     total_str = f"{total_year:,}"
-    total_label_x = 18 + len(total_str) * 14 + 8
+    total_num_w = sum(7.0 if ch == "," else 13.5 for ch in total_str)
+    total_label_x = round(18 + total_num_w + 8, 1)
     private_cnt = int(stats["private"])
     public_commits = int(stats["commits"])
     if private_cnt > 0:
