@@ -24,6 +24,14 @@ Zero-dependency security layer between AI agents and real databases, MCP tools, 
 Offline forensic engine that checks whether field photos, GPS coordinates, and weighbridge slips agree with solar geometry, energy math, perceptual image history, and C2PA provenance, then exports a signed proof archive. An audit tool should not need an API key to notice the sun was in the wrong sky.
 > [`v2.0.0`](https://github.com/manoj-ck2008/shadowproof/releases/tag/v2.0.0) · `offline-first` · [`OpenSSF Scorecard`](https://scorecard.dev/viewer/?uri=github.com/manoj-ck2008/shadowproof)
 
+#### [FieldLab](https://github.com/manoj-ck2008/FieldLab) &nbsp;·&nbsp; `Kotlin` `C++20` `Jetpack Compose` `JNI` `MIT`
+Strictly offline Android room-survey instrument backed by scalar C++20 math over a 16 KB-aligned JNI bridge, SQLite v3, and privacy-enforced Exchange v2 exports. Flags bumped sensors, refuses to subtract mismatched phone orientations, and asks for zero internet, camera, or location permissions because a phone compass is not a radiation meter.
+> `zero network perms` · `C++20 + JNI` · [`CI`](https://github.com/manoj-ck2008/FieldLab/actions/workflows/ci.yml)
+
+#### [PromptOptimiser](https://github.com/manoj-ck2008/PromptOptimiser) &nbsp;·&nbsp; `Python` `Qwen3-1.7B` `SQLite FTS5` `Ollama` `Apache-2.0`
+Local 1.7B Qwen3 prompt-compiler specialist paired with a zero-dependency `127.0.0.1` workbench, deterministic secret scrubbing, SQLite FTS5 notes, and GGUF/Ollama export trained on 100% synthetic data. Never executes your task or invents missing files; it just turns 2 a.m. rambling into a clean, constraint-locked prompt before the real model sees it.
+> `100% synthetic` · `~1.1 GB Q4_K_M` · [`eval report`](https://github.com/manoj-ck2008/PromptOptimiser/blob/main/evaluation/RUN1_EVAL_REPORT.md)
+
 #### [MindsMeet](https://mindsmeet.vercel.app) &nbsp;·&nbsp; `React` `Three.js` `Express` `PostgreSQL` *(live app, private repo)*
 Live campus skill-exchange platform where time is the currency and PostgreSQL enforces the double-entry ledger, row-level security, and semantic mentor search. Opens with a custom WebGL2 and Rapier3D physics balance scale, mostly because a static hero section felt underwhelming.
 > [`mindsmeet.vercel.app`](https://mindsmeet.vercel.app) · `WebGL2 + Rapier3D` · `PostgreSQL + pgvector`
@@ -43,6 +51,7 @@ JavaFX desktop placement-readiness studio built on raw JDBC, custom connection p
 | :--- | :--- | :--- | :--- |
 | [python/typeshed](https://github.com/python/typeshed) | [#17066](https://github.com/python/typeshed/pull/17066) | `Merged` | `[colorful]` Replace `FloatInt` alias with `float \| int` |
 | [open-telemetry/opentelemetry-python-contrib](https://github.com/open-telemetry/opentelemetry-python-contrib) | [#5424](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5424) | `Approved` | Stable HTTP semantic conventions opt-in for `aws-lambda` with query redaction |
+| [open-telemetry/opentelemetry-lambda](https://github.com/open-telemetry/opentelemetry-lambda) | [#3135](https://github.com/open-telemetry/opentelemetry-lambda/pull/3135) | `Open` | Add OTLP metrics, logs, and concurrent flush support to the Go Lambda sample (fixes [#1950](https://github.com/open-telemetry/opentelemetry-lambda/issues/1950)) |
 | [openvinotoolkit/openvino.genai](https://github.com/openvinotoolkit/openvino.genai) | [#5428](https://github.com/openvinotoolkit/openvino.genai/pull/5428) | `Open` | Fix repeated and missing `delta_tokens` in `TextParserStreamer` (fixes [#5420](https://github.com/openvinotoolkit/openvino.genai/issues/5420)) |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | [#41496](https://github.com/openvinotoolkit/openvino/pull/41496) | `Open` | C++ PyTorch frontend `aten::fmax` and `aten::fmin` support (part of [#41473](https://github.com/openvinotoolkit/openvino/issues/41473)) |
 | [open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin) | [#2052](https://github.com/open-telemetry/opentelemetry-kotlin/pull/2052) | `Open` | Rate-limited conversion error reporting in protobuf exporters and compat layer |
@@ -56,9 +65,9 @@ JavaFX desktop placement-readiness studio built on raw JDBC, custom connection p
 
 ### Toolbelt
 
-- **Languages:** Python, TypeScript, C++, C, Java, Kotlin, SQL, Dart (mid)
+- **Languages:** Python, TypeScript, C++, C, Go, Java, Kotlin, SQL, Dart (mid)
 - **Web, Mobile & Desktop:** React, Vite, Tailwind, Three.js / WebGL2, Jetpack Compose (KMP), Flutter, JavaFX
-- **Backend, ML & Security:** Node.js, FastAPI, PostgreSQL, MySQL, SQLite, PyTorch, OpenVINO, OpenTelemetry, TFLite, YOLO
+- **Backend, ML & Security:** Node.js, FastAPI, PostgreSQL, MySQL, SQLite (FTS5), PyTorch, OpenVINO, OpenTelemetry, Ollama / GGUF, TFLite, YOLO
 
 ---
 

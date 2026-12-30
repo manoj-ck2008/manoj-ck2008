@@ -34,7 +34,7 @@
   <text x="540" y="90" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">
     <tspan fill="#3FB950">$</tspan>
     <tspan fill="#8B949E"> stack </tspan>
-    <tspan fill="#C9D1D9">Py · TS · C++ · Java · Kt · SQL</tspan>
+    <tspan fill="#C9D1D9">Py · TS · C++ · Go · Kt · Java · SQL</tspan>
   </text>
   <text x="540" y="113" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">
     <tspan fill="#3FB950">$</tspan>
