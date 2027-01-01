@@ -100,6 +100,9 @@ def resolve_status(owner: str, repo: str, number: int, token: str | None) -> str
     return fetch_status_rest(owner, repo, number, None)
 
 
+STATUS_ORDER = {"`Merged`": 0, "`Approved`": 1, "`Open`": 2, "`Draft`": 3, "`Closed`": 4}
+
+
 def update_readme(readme_path: Path, token: str | None, dry_run: bool) -> int:
     text = readme_path.read_text(encoding="utf-8")
     if START_MARKER not in text or END_MARKER not in text:
@@ -110,37 +113,49 @@ def update_readme(readme_path: Path, token: str | None, dry_run: bool) -> int:
     block, after = rest.split(END_MARKER, 1)
 
     changes: list[str] = []
-    updated_lines: list[str] = []
-    for line in block.splitlines():
+    header_lines: list[str] = []
+    pr_rows: list[tuple[int, int, str]] = []
+    trailing_lines: list[str] = []
+    seen_rows = False
+    for idx, line in enumerate(block.splitlines()):
         match = ROW_RE.match(line)
         if not match:
-            updated_lines.append(line)
+            if seen_rows:
+                trailing_lines.append(line)
+            else:
+                header_lines.append(line)
             continue
+        seen_rows = True
         repo_col, owner, repo, num_str, current_status, scope_col = match.groups()
         number = int(num_str)
         new_status = f"`{resolve_status(owner, repo, number, token)}`"
         status_summary = f"{owner}/{repo}#{number}: {current_status} -> {new_status}"
         if current_status != new_status:
             changes.append(status_summary)
-            updated_lines.append(
+            rendered = (
                 f"| {repo_col} | [#{number}](https://github.com/{owner}/{repo}/pull/{number}) | {new_status} | {scope_col} |"
             )
         else:
             print(f"OK {owner}/{repo}#{number}: {current_status}")
-            updated_lines.append(line)
+            rendered = line
+        pr_rows.append((STATUS_ORDER.get(new_status, 99), idx, rendered))
 
+    sorted_rows = [row for _, _, row in sorted(pr_rows, key=lambda item: (item[0], item[1]))]
+    updated_lines = header_lines + sorted_rows + trailing_lines
     new_block = "\n".join(updated_lines)
     if block.startswith("\n") and not new_block.startswith("\n"):
         new_block = "\n" + new_block
     if block.endswith("\n") and not new_block.endswith("\n"):
         new_block += "\n"
 
-    if not changes:
+    if new_block == block:
         print("No PR status changes needed.")
         return 0
 
     for item in changes:
         print(f"UPDATE {item}")
+    if not changes:
+        print("UPDATE reordered PR table rows by status.")
 
     if dry_run:
         print("Dry run: README.md not modified.")

@@ -195,25 +195,34 @@ def summarize_active_repos(prs: list[dict], limit: int = 3) -> list[dict]:
     rows = []
     for item in ranked:
         pr_items = sorted(item["prs"], key=lambda p: p[0], reverse=True)
-        nums = ", ".join(f"#{n}" for n, _ in pr_items[:2])
-        if len(pr_items) > 2:
-            nums += f" (+{len(pr_items) - 2})"
-        statuses = {s for _, s in pr_items}
-        if statuses == {"merged"}:
-            suffix = "merged"
-        elif statuses == {"approved"}:
-            suffix = "approved"
-        elif "approved" in statuses and "open" in statuses:
-            suffix = "approved & open"
-        elif "merged" in statuses and "open" in statuses:
-            suffix = "merged & open"
+        merged_nums = [n for n, s in pr_items if s == "merged"]
+        approved_nums = [n for n, s in pr_items if s == "approved"]
+        open_nums = [n for n, s in pr_items if s == "open"]
+
+        if len(pr_items) == 1:
+            n, status = pr_items[0]
+            label = {"merged": "merged", "approved": "approved"}.get(status, "in review")
+            subtitle = f"PR #{n} ({label})"
+        elif merged_nums and (approved_nums or open_nums):
+            rest_cnt = len(approved_nums) + len(open_nums)
+            if len(merged_nums) == 1:
+                subtitle = f"PR #{merged_nums[0]} merged · {rest_cnt} in review"
+            else:
+                subtitle = f"{len(merged_nums)} merged · {rest_cnt} in review"
+        elif approved_nums and open_nums:
+            subtitle = f"{len(approved_nums)} approved · {len(open_nums)} in review"
         else:
-            suffix = "in review"
-        prefix = "PR" if len(pr_items) == 1 else "PRs"
+            nums = ", ".join(f"#{n}" for n, _ in pr_items[:2])
+            if len(pr_items) > 2:
+                nums += f" (+{len(pr_items) - 2})"
+            status = pr_items[0][1]
+            label = {"merged": "merged", "approved": "approved"}.get(status, "in review")
+            subtitle = f"PRs {nums} ({label})"
+
         rows.append(
             {
                 "title": shorten_repo_name(item["name"]),
-                "subtitle": f"{prefix} {nums} ({suffix})",
+                "subtitle": subtitle,
                 "color": item["lang_color"],
             }
         )
